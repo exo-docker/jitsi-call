@@ -1,6 +1,6 @@
 FROM exoplatform/jdk:25-ubuntu-2604
 
-ARG JITSI_CALL_VERSION=7.3.0-20261203
+ARG JITSI_CALL_VERSION=7.3.0-20261207
 
 # Install tini for proper init (signal forwarding + zombie reaping)
 # and curl for the healthcheck, in a single layer with no extra cache
