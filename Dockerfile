@@ -1,4 +1,4 @@
-FROM azul/zulu-openjdk-alpine:21-latest
+FROM azul/zulu-openjdk-alpine:25-latest
 
 ARG JITSI_CALL_VERSION=8.0.0-M01
 
